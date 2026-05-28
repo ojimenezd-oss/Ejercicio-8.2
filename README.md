@@ -4,15 +4,12 @@ Ejercicio 8.2 pagina 483 (Texto: Ejercicios de programación)
 from tkinter import *
 import math
 
-
-# Clase Notas
 class Notas:
 
     def __init__(self):
 
         self.listaNotas = [0, 0, 0, 0, 0]
 
-    # Método promedio
     def calcularPromedio(self):
 
         suma = 0
@@ -24,7 +21,6 @@ class Notas:
 
         return promedio
 
-    # Método desviación
     def calcularDesviacion(self):
 
         promedio = self.calcularPromedio()
@@ -39,7 +35,6 @@ class Notas:
 
         return desviacion
 
-    # Método mayor
     def calcularMayor(self):
 
         mayor = self.listaNotas[0]
@@ -52,7 +47,6 @@ class Notas:
 
         return mayor
 
-    # Método menor
     def calcularMenor(self):
 
         menor = self.listaNotas[0]
@@ -66,7 +60,6 @@ class Notas:
         return menor
 
 
-# Clase ventana principal
 class VentanaPrincipal:
 
     def __init__(self):
